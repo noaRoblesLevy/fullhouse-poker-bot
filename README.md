@@ -1,4 +1,4 @@
-﻿# Fullhouse poker bot
+# Fullhouse poker bot
 
 No-limit Texas Hold'em bot in Python, built from scratch for the Fullhouse 2027 hackathon (London).
 
