@@ -1,5 +1,3 @@
-"""Tests for milestone 1. Run: python -m pytest"""
-
 import pytest
 
 from pokerbot.cards import Card, Deck

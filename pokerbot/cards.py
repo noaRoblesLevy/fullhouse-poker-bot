@@ -1,12 +1,3 @@
-"""Milestone 1: cards and a deck.
-
-Standard poker notation: rank + suit, two characters.
-    "Ah" = ace of hearts, "Td" = ten of diamonds, "2c" = two of clubs.
-
-Ranks from low to high: 2 3 4 5 6 7 8 9 T J Q K A
-Suits: c (clubs), d (diamonds), h (hearts), s (spades)
-"""
-
 import random
 
 RANKS = "23456789TJQKA"
