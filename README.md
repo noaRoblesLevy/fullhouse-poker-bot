@@ -23,7 +23,7 @@ The Season 1 engine ([uzlez/fullhouse-engine](https://github.com/uzlez/fullhouse
 |---|---|---|
 | 1 | Cards and deck | done |
 | 2 | Hand evaluator (verified against `treys`) | done |
-| 3 | Local test environment (Season 1 engine + reference bots) | |
+| 3 | Local test environment (Season 1 engine + reference bots) | done |
 | 4 | First bot + format adapter | |
 | 5 | Monte Carlo equity against 1 to 5 opponents | |
 | 6 | Position-aware preflop, pot odds and EV | |
